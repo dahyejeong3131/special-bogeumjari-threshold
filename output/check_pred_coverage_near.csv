@@ -1,0 +1,4 @@
+region,sales_700m_to_1_1bn,share_with_pred,median_area_with,median_area_without
+gyeonggi,15639,0.937,84.94000000000001,84.9856
+incheon,1513,0.946,84.9766,101.5618
+seoul,13807,0.892,75.05799999999999,84.39500000000001

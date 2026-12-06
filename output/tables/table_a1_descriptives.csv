@@ -1,0 +1,15 @@
+band,period,sales,sales_per_month,median_price_100m,median_area_m2,median_age,share_seoul,complexes
+above (900m to 1bn),Jan to Jun 2022,585,97.5,11.6,84.9,14,0.571,290
+above (900m to 1bn),Jul to Nov 2022,283,56.6,10,84.9,9,0.512,153
+above (900m to 1bn),Dec 2022 to Feb 2023,561,187,9,84.8,10,0.54,191
+above (900m to 1bn),On: Mar to Jul 2023,1804,360.8,9.5,84.9,13,0.596,403
+above (900m to 1bn),Aug 2023,378,378,9.95,84.9,14,0.632,206
+above (900m to 1bn),Sep 2023,343,343,9.97,84.9,14,0.644,213
+above (900m to 1bn),Off: Oct 2023 to Jan 2024,744,186,9.8,84.9,14,0.556,312
+below (800m to 900m),Jan to Jun 2022,913,152.2,10.3,84.8,14,0.478,404
+below (800m to 900m),Jul to Nov 2022,380,76,8.8,84.9,7.5,0.363,211
+below (800m to 900m),Dec 2022 to Feb 2023,892,297.3,8,84.8,8,0.352,292
+below (800m to 900m),On: Mar to Jul 2023,2602,520.4,8.48,84.8,13,0.439,545
+below (800m to 900m),Aug 2023,540,540,8.8,84.8,13,0.493,283
+below (800m to 900m),Sep 2023,475,475,8.88,84.8,15,0.503,285
+below (800m to 900m),Off: Oct 2023 to Jan 2024,1036,259,8.65,84.8,15,0.515,427

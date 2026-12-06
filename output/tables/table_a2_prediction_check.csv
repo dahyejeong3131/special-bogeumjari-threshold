@@ -1,0 +1,29 @@
+band,period,sales,median_error_pct,median_abs_error_pct,same_side_of_900m
+700m to 800m,Jan to Jun 2022,1342,21.3,21.3,0.532
+700m to 800m,Jul to Nov 2022,661,3.3,8.6,0.926
+700m to 800m,Dec 2022 to Feb 2023,1316,-4.8,6.7,0.989
+700m to 800m,On: Mar to Jul 2023,4157,0.9,6.1,0.968
+700m to 800m,Aug 2023,854,3.9,6.1,0.956
+700m to 800m,Sep 2023,734,5.4,7.1,0.958
+700m to 800m,Off: Oct 2023 to Jan 2024,1792,2.9,6.4,0.956
+800m to 900m (below),Jan to Jun 2022,913,20.8,20.8,0.099
+800m to 900m (below),Jul to Nov 2022,380,3.1,7.8,0.639
+800m to 900m (below),Dec 2022 to Feb 2023,892,-4.9,6.2,0.944
+800m to 900m (below),On: Mar to Jul 2023,2602,0.1,5.3,0.794
+800m to 900m (below),Aug 2023,540,3.7,6,0.646
+800m to 900m (below),Sep 2023,475,4.9,6.7,0.613
+800m to 900m (below),Off: Oct 2023 to Jan 2024,1036,3,6,0.707
+900m to 1bn (above),Jan to Jun 2022,585,22,22,0.99
+900m to 1bn (above),Jul to Nov 2022,283,5.9,8.9,0.809
+900m to 1bn (above),Dec 2022 to Feb 2023,561,-5.1,6.6,0.458
+900m to 1bn (above),On: Mar to Jul 2023,1804,-0.5,6.4,0.669
+900m to 1bn (above),Aug 2023,378,4.5,6.9,0.831
+900m to 1bn (above),Sep 2023,343,5,6.7,0.834
+900m to 1bn (above),Off: Oct 2023 to Jan 2024,744,2.9,7.1,0.765
+1bn to 1.1bn,Jan to Jun 2022,501,22,22,1
+1bn to 1.1bn,Jul to Nov 2022,206,3.1,7.5,0.917
+1bn to 1.1bn,Dec 2022 to Feb 2023,542,-6.5,7.6,0.779
+1bn to 1.1bn,On: Mar to Jul 2023,1699,-0.5,6.9,0.909
+1bn to 1.1bn,Aug 2023,322,2.5,7.2,0.953
+1bn to 1.1bn,Sep 2023,305,6,7.5,0.974
+1bn to 1.1bn,Off: Oct 2023 to Jan 2024,687,2.8,6.9,0.955

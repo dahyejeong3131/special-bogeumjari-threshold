@@ -1,0 +1,5 @@
+data/
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/

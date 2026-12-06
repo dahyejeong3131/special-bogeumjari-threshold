@@ -1,0 +1,9 @@
+step,rows,extraction_date
+1 raw records (all query files),441490,2026-12-06
+2 drop cancelled deals,421157,2026-12-06
+"3 drop invalid date, price or area",421157,2026-12-06
+4 contracts January 2021 to January 2024,421157,2026-12-06
+5 drop exact duplicates (all reported fields),418665,2026-12-06
+6 drop rows with unknown district code,418665,2026-12-06
+7 brokered only (main specification),401390,2026-12-06
+"8 brokered, January 2022 to January 2024 (main window)",197634,2026-12-06

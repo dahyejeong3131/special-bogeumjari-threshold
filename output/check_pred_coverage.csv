@@ -1,0 +1,7 @@
+region,has_pred,sales,median_price,median_age,median_area,share
+gyeonggi,FALSE,6310,49000,3,75.865,0.048
+gyeonggi,TRUE,123955,41800,19,74.98,0.952
+incheon,FALSE,1361,32000,7,62.64,0.058
+incheon,TRUE,22025,33000,23,70.5618,0.942
+seoul,FALSE,6343,84000,19,83.7,0.144
+seoul,TRUE,37640,89000,20,68.307,0.856
